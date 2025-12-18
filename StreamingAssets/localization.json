@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "key": "game_title",
+      "value": "My Amazing Game"
+    },
+    {
+      "key": "welcome_message",
+      "value": "Welcome directly from JSON file!"
+    },
+    {
+      "key": "btn_start",
+      "value": "Start Game"
+    }
+  ]
+}
